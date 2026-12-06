@@ -47,6 +47,10 @@ a package, files sit at their path relative to `$HOME`.
 | `omarchy` | `~/.config/omarchy/hooks/theme-set.d/20-tmux-see-through`, `~/.config/omarchy/shell.json` |
 | `cliamp` | `~/.config/cliamp/config.toml` |
 | `cursor` | `~/.config/Cursor/User/keybindings.json`, `~/.config/Cursor/User/settings.json` |
+| `mpv` | `~/.config/mpv/mpv.conf`, `~/.config/mpv/input.conf`, `~/.config/mpv/scripts/omaview.lua`, `~/.config/mpv/script-opts/omaview.conf` |
+
+`~/.config/mimeapps.list` is not stowed either, because `xdg-mime` rewrites it in place.
+`make rice` runs `scripts/set-video-defaults.sh` to point every video type at mpv.
 
 `themes/vague/shell.toml` is not a stow package. `scripts/install-theme.sh` deletes
 `~/.config/omarchy/themes/vague` and copies it fresh from a clone cached in

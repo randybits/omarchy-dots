@@ -38,6 +38,7 @@ make rice
 | `omarchy` | `~/.config/omarchy/shell.json` | Bar layout and widgets (NetCaptain, world clocks in Celsius, short date), idle timers, and the omacast launcher plugin. See [Notes](#notes) |
 | `cliamp` | `~/.config/cliamp/config.toml` | Starts the cliamp music player in the free Radio provider |
 | `cursor` | `~/.config/Cursor/User/keybindings.json`, `~/.config/Cursor/User/settings.json` | `Ctrl+L` clears the integrated terminal instead of opening Cursor's AI chat; relative line numbers; Omarchy theme |
+| `mpv` | `~/.config/mpv/mpv.conf`, `~/.config/mpv/input.conf`, `~/.config/mpv/scripts/omaview.lua`, `~/.config/mpv/script-opts/omaview.conf` | mpv looks and behaves like Omaview: its overlay, timeline, icons, corner and volume pop-ups in the current theme's colors, and Omaview's keys. The controls show when the pointer moves and fade after 3 seconds (`autohide` in `omaview.conf`). Optional `thumbfast` script adds timeline previews. `make rice` also runs `scripts/set-video-defaults.sh`, which makes mpv open every video type, in Folio too |
 | `themes` (copied, not stowed) | `~/.config/omarchy/themes/vague/shell.toml` | Popup, menu, and notification opacity. Solid (`1.0`) for now; see [Glass effect](#glass-effect) |
 
 ## Keybinds (Only the changed ones)
